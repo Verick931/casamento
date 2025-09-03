@@ -1,0 +1,442 @@
+/* Reset e configurações base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+    color: #4a4a4a;
+    overflow-x: hidden;
+    background: linear-gradient(135deg, #f8f4ff 0%, #e8d5ff 50%, #f0e6ff 100%);
+    min-height: 100vh;
+}
+
+/* Fundo com rosas transparentes */
+.background-roses {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-image: 
+        radial-gradient(circle at 20% 20%, rgba(186, 85, 211, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 30%, rgba(147, 112, 219, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 40% 70%, rgba(221, 160, 221, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 90% 80%, rgba(186, 85, 211, 0.06) 0%, transparent 50%),
+        radial-gradient(circle at 10% 90%, rgba(147, 112, 219, 0.1) 0%, transparent 50%);
+    animation: floatingRoses 20s ease-in-out infinite;
+}
+
+@keyframes floatingRoses {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    25% { transform: translateY(-10px) rotate(1deg); }
+    50% { transform: translateY(-5px) rotate(-1deg); }
+    75% { transform: translateY(-15px) rotate(0.5deg); }
+}
+
+/* Container principal */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho principal */
+.main-header {
+    text-align: center;
+    padding: 80px 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 244, 255, 0.8) 100%);
+    backdrop-filter: blur(10px);
+    border-radius: 0 0 50px 50px;
+    margin-bottom: 60px;
+    box-shadow: 0 10px 30px rgba(186, 85, 211, 0.1);
+}
+
+.couple-names {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #8b5a96;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    animation: fadeInUp 1s ease-out;
+}
+
+.groom-name, .bride-name {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.heart {
+    font-size: 2.5rem;
+    color: #e91e63;
+    animation: heartbeat 2s ease-in-out infinite;
+    display: inline-block;
+    margin: 0 20px;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.wedding-date {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #6a4c93;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.wedding-subtitle {
+    font-size: 1.2rem;
+    color: #8b5a96;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* Seções gerais */
+section {
+    margin-bottom: 80px;
+    padding: 60px 0;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    text-align: center;
+    color: #6a4c93;
+    margin-bottom: 50px;
+    position: relative;
+    font-weight: 600;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #ba55d3, #9370db);
+    border-radius: 2px;
+}
+
+/* Contador regressivo */
+.countdown-section {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 244, 255, 0.9) 100%);
+    backdrop-filter: blur(15px);
+    border-radius: 30px;
+    margin: 0 20px;
+    box-shadow: 0 15px 35px rgba(186, 85, 211, 0.15);
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.countdown-item {
+    text-align: center;
+    background: linear-gradient(135deg, #ba55d3, #9370db);
+    color: white;
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(186, 85, 211, 0.3);
+    transition: all 0.3s ease;
+    min-width: 120px;
+}
+
+.countdown-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(186, 85, 211, 0.4);
+}
+
+.countdown-number {
+    display: block;
+    font-size: 3rem;
+    font-weight: 700;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.countdown-label {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.9;
+}
+
+/* Mensagens de amor */
+.love-messages {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(240, 230, 255, 0.7) 100%);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    margin: 0 20px;
+    box-shadow: 0 10px 30px rgba(147, 112, 219, 0.1);
+}
+
+.messages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.message-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 244, 255, 0.8) 100%);
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(186, 85, 211, 0.1);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(186, 85, 211, 0.1);
+}
+
+.message-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(186, 85, 211, 0.2);
+}
+
+.message-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #6a4c93;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.message-card p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #5a5a5a;
+}
+
+/* Seção de localização */
+.location-section {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 244, 255, 0.8) 100%);
+    backdrop-filter: blur(15px);
+    border-radius: 30px;
+    margin: 0 20px;
+    box-shadow: 0 15px 35px rgba(147, 112, 219, 0.15);
+}
+
+.locations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.location-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 244, 255, 0.9) 100%);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(186, 85, 211, 0.1);
+    transition: all 0.3s ease;
+}
+
+.location-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(186, 85, 211, 0.2);
+}
+
+.location-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #6a4c93;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.location-name {
+    font-size: 1.3rem;
+    color: #8b5a96;
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.location-time {
+    font-size: 1.1rem;
+    color: #9370db;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.map-container {
+    width: 100%;
+    height: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    border: 2px solid rgba(186, 85, 211, 0.1);
+}
+
+/* Mensagem final */
+.final-message {
+    text-align: center;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 244, 255, 0.9) 100%);
+    backdrop-filter: blur(15px);
+    border-radius: 30px;
+    margin: 0 20px;
+    box-shadow: 0 15px 35px rgba(186, 85, 211, 0.15);
+}
+
+.final-text {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: #5a5a5a;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.signature {
+    margin-top: 40px;
+}
+
+.signature p {
+    font-size: 1.2rem;
+    color: #8b5a96;
+    margin-bottom: 10px;
+}
+
+.couple-signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    color: #6a4c93;
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Rodapé */
+.main-footer {
+    background: linear-gradient(135deg, #6a4c93 0%, #8b5a96 100%);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 60px;
+}
+
+.main-footer p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* Animações */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .couple-names {
+        font-size: 2.5rem;
+        line-height: 1.2;
+    }
+    
+    .groom-name, .bride-name {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    .heart {
+        display: block;
+        margin: 15px 0;
+    }
+    
+    .countdown-container {
+        gap: 20px;
+    }
+    
+    .countdown-item {
+        min-width: 100px;
+        padding: 20px 15px;
+    }
+    
+    .countdown-number {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .locations-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .messages-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .message-card {
+        padding: 30px 20px;
+    }
+    
+    .final-text {
+        font-size: 1.1rem;
+    }
+    
+    .couple-signature {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    section {
+        margin-bottom: 60px;
+        padding: 40px 0;
+    }
+    
+    .main-header {
+        padding: 60px 0;
+        margin-bottom: 40px;
+    }
+    
+    .couple-names {
+        font-size: 2rem;
+    }
+    
+    .wedding-date {
+        font-size: 1.5rem;
+    }
+    
+    .countdown-item {
+        min-width: 80px;
+        padding: 15px 10px;
+    }
+    
+    .countdown-number {
+        font-size: 2rem;
+    }
+    
+    .map-container {
+        height: 250px;
+    }
+}
+

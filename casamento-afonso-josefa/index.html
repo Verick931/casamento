@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casamento Afonso & Josefa - 05 de Setembro 2025</title>
+    <meta name="description" content="Website do casamento de Afonso Manuel Amaro e Josefa Domingos Manuel - 05 de Setembro 2025">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:wght@300;400;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://maps.google.com/maps/api/js?key=AIzaSyCvCDkYieuUBmMWon_mfLAfjuaeuosuqow&sensor=false"></script>
+</head>
+<body>
+    <!-- Fundo com rosas transparentes -->
+    <div class="background-roses"></div>
+    
+    <!-- Cabeçalho principal -->
+    <header class="main-header">
+        <div class="container">
+            <h1 class="couple-names">
+                <span class="groom-name">Afonso Manuel Amaro</span>
+                <span class="heart">💕</span>
+                <span class="bride-name">Josefa Domingos Manuel</span>
+            </h1>
+            <p class="wedding-date">05 de Setembro de 2025</p>
+            <p class="wedding-subtitle">Celebrando o nosso amor eterno</p>
+        </div>
+    </header>
+
+    <!-- Contador regressivo -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2 class="section-title">Contagem Regressiva</h2>
+            <div class="countdown-container">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">0</span>
+                    <span class="countdown-label">Dias</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">0</span>
+                    <span class="countdown-label">Horas</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">0</span>
+                    <span class="countdown-label">Minutos</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">0</span>
+                    <span class="countdown-label">Segundos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mensagens de amor -->
+    <section class="love-messages">
+        <div class="container">
+            <h2 class="section-title">A Nossa História de Amor</h2>
+            <div class="messages-grid">
+                <div class="message-card">
+                    <h3>O Nosso Encontro</h3>
+                    <p>Dois corações que se encontraram e descobriram que juntos formam uma só alma. O amor verdadeiro não tem pressa, mas quando chega, transforma tudo à sua volta numa sinfonia perfeita.</p>
+                </div>
+                <div class="message-card">
+                    <h3>O Pedido</h3>
+                    <p>No momento mais especial das nossas vidas, prometemos caminhar juntos para sempre. Com você ao meu lado, cada dia é uma nova aventura cheia de amor, carinho e cumplicidade.</p>
+                </div>
+                <div class="message-card">
+                    <h3>O Nosso Futuro</h3>
+                    <p>Hoje celebramos não apenas o nosso amor, mas o início de uma jornada eterna. Que a nossa união seja abençoada com muita felicidade, compreensão e amor infinito.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localização da cerimónia -->
+    <section class="location-section">
+        <div class="container">
+            <h2 class="section-title">Onde Nos Encontrar</h2>
+            
+            <div class="locations-grid">
+                <!-- Igreja -->
+                <div class="location-card">
+                    <h3>Cerimónia Religiosa</h3>
+                    <p class="location-name">Igreja</p>
+                    <p class="location-time">16:00</p>
+                    <div class="map-container" id="church-map"></div>
+                </div>
+
+                <!-- Salão de festas -->
+                <div class="location-card">
+                    <h3>Recepção</h3>
+                    <p class="location-name">Salão de Festas</p>
+                    <p class="location-time">21:00</p>
+                    <div class="map-container" id="reception-map"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mensagem final -->
+    <section class="final-message">
+        <div class="container">
+            <h2 class="section-title">Juntem-se a Nós</h2>
+            <p class="final-text">
+                A vossa presença é o maior presente que podemos receber. 
+                Venham celebrar connosco este momento único e especial das nossas vidas.
+                Que este dia seja repleto de alegria, amor e bênçãos para todos nós.
+            </p>
+            <div class="signature">
+                <p>Com amor,</p>
+                <p class="couple-signature">Afonso & Josefa</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Casamento Afonso & Josefa. Feito com 💕</p>
+        </div>
+    </footer>
+
+    <!-- Áudio da marcha nupcial -->
+    <audio id="wedding-music" preload="auto">
+        <source src="audio/Marcha Nupcial - Original.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+
